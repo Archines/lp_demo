@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(docker compose:*)",
+      "WebFetch(domain:skills.sh)",
+      "Bash(npx skillsadd:*)",
+      "Bash(npx:*)",
+      "Bash(npm search:*)",
+      "Bash(mv lp-director.md LP統括ディレクター.md)",
+      "Bash(mv otomo-review.md 大友レビュアー.md)",
+      "Bash(mv designer-review.md デザイン監督.md)",
+      "Bash(git add:*)"
+    ]
+  }
+}

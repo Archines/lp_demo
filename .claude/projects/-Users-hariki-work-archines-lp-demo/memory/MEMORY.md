@@ -1,0 +1,1 @@
+- [feedback_focus_on_visible.md](feedback_focus_on_visible.md) - LP制作は「見えるものを作る」に集中。インフラ系提案は後回し。
