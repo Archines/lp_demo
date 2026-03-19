@@ -1,0 +1,1374 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>竹之内社長オンラインサロン | 成功率90%超の現役社長が、あなたのビジネスを変える</title>
+  <meta name="description" content="20事業経営・成功率90%超の竹之内社長が直接指導するオンラインサロン。BizMind AI、営業チーム、投資機会など全16特典。月額11,000円。">
+  <!-- OGP -->
+  <meta property="og:title" content="竹之内社長オンラインサロン | 成功率90%超の現役社長が、あなたのビジネスを変える">
+  <meta property="og:description" content="20事業経営・成功率90%超の竹之内社長が直接指導。BizMind AI、営業チーム、投資機会など全16特典。月額11,000円。">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="images/ogp.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="竹之内社長オンラインサロン">
+  <meta name="twitter:description" content="成功率90%超の現役社長が直接指導するオンラインサロン。月額11,000円で全16特典。">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            gold: {
+              50: '#FFF9E6',
+              100: '#FFF0B3',
+              200: '#FFE680',
+              300: '#FFDB4D',
+              400: '#FFD11A',
+              500: '#D4A017',
+              600: '#B8860B',
+              700: '#8B6914',
+              800: '#6B4F1D',
+              900: '#4A3728',
+            },
+            dark: {
+              50: '#f5f5f5',
+              100: '#e0e0e0',
+              200: '#bdbdbd',
+              300: '#9e9e9e',
+              400: '#757575',
+              500: '#616161',
+              600: '#424242',
+              700: '#303030',
+              800: '#1a1a1a',
+              900: '#0d0d0d',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    * { font-family: 'Noto Sans JP', sans-serif; }
+    html { scroll-behavior: smooth; }
+
+    .gold-text {
+      background: linear-gradient(135deg, #FFD700, #B8860B, #FFD700);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .cta-btn {
+      background: linear-gradient(135deg, #FFD700, #B8860B);
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 20px rgba(212, 160, 23, 0.4);
+    }
+    .cta-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 30px rgba(212, 160, 23, 0.6);
+    }
+    .cta-btn:active {
+      transform: translateY(0);
+      box-shadow: 0 2px 10px rgba(212, 160, 23, 0.3);
+    }
+
+    .fade-in {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 0.8s ease, transform 0.8s ease;
+    }
+    .fade-in.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .section-divider {
+      background: linear-gradient(90deg, transparent, #B8860B, transparent);
+      height: 1px;
+    }
+
+    .feature-card {
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .feature-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 40px rgba(0,0,0,0.3);
+    }
+
+    .stat-number {
+      background: linear-gradient(135deg, #FFD700, #FFA500);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    .faq-answer.open {
+      max-height: 800px;
+      transition: max-height 0.45s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .vip-glow {
+      box-shadow: 0 0 30px rgba(255, 215, 0, 0.3);
+    }
+
+    /* Mobile fixed CTA bar */
+    .mobile-cta-bar {
+      transform: translateY(100%);
+      transition: transform 0.3s ease;
+    }
+    .mobile-cta-bar.show {
+      transform: translateY(0);
+    }
+
+    /* Pullquote style */
+    .pullquote {
+      border-left: 4px solid #B8860B;
+      padding-left: 1.5rem;
+      font-style: italic;
+    }
+
+    /* Subtle pulse for CTA */
+    @keyframes subtlePulse {
+      0%, 100% { box-shadow: 0 4px 20px rgba(212, 160, 23, 0.4); }
+      50% { box-shadow: 0 4px 30px rgba(212, 160, 23, 0.6); }
+    }
+    .cta-pulse {
+      animation: subtlePulse 3s ease-in-out infinite;
+    }
+
+    /* Authority badge */
+    .authority-badge {
+      background: rgba(184, 134, 11, 0.15);
+      border: 1px solid rgba(184, 134, 11, 0.3);
+    }
+
+    /* Floating gold particles */
+    .particles {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      pointer-events: none;
+    }
+    .particle {
+      position: absolute;
+      width: 4px;
+      height: 4px;
+      background: radial-gradient(circle, #FFD700, transparent);
+      border-radius: 50%;
+      animation: float linear infinite;
+      opacity: 0;
+    }
+    @keyframes float {
+      0% { transform: translateY(100vh) scale(0); opacity: 0; }
+      10% { opacity: 0.8; }
+      90% { opacity: 0.3; }
+      100% { transform: translateY(-10vh) scale(1.5); opacity: 0; }
+    }
+
+    /* Section with background image overlay */
+    .bg-image-overlay {
+      position: relative;
+    }
+    .bg-image-overlay::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background-size: cover;
+      background-position: center;
+      opacity: 0.15;
+    }
+
+    /* Number counter animation */
+    .count-up {
+      transition: all 1s ease-out;
+    }
+  </style>
+</head>
+<body class="bg-dark-900 text-white">
+
+  <!-- ============================================ -->
+  <!-- FIRST VIEW -->
+  <!-- ============================================ -->
+  <section class="relative min-h-screen flex items-center justify-center overflow-hidden">
+    <div class="absolute inset-0 bg-gradient-to-b from-dark-900 via-dark-800 to-dark-900"></div>
+    <div class="absolute inset-0 opacity-10" style="background-image: radial-gradient(circle at 20% 50%, #B8860B 0%, transparent 50%), radial-gradient(circle at 80% 50%, #B8860B 0%, transparent 50%);"></div>
+    <!-- Gold particles -->
+    <div class="particles" id="particles"></div>
+
+    <div class="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 py-20 text-center">
+      <!-- Authority badges -->
+      <div class="flex flex-wrap justify-center gap-3 mb-8 fade-in">
+        <span class="authority-badge text-gold-400 text-xs sm:text-sm px-4 py-2 rounded-full">20事業経営</span>
+        <span class="authority-badge text-gold-400 text-xs sm:text-sm px-4 py-2 rounded-full">成功率90%超</span>
+        <span class="authority-badge text-gold-400 text-xs sm:text-sm px-4 py-2 rounded-full">令和の虎出演</span>
+      </div>
+
+      <!-- Main copy -->
+      <h1 class="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-black leading-snug sm:leading-tight mb-8 fade-in" style="letter-spacing: -0.01em;">
+        <span class="text-white">「1つのアドバイス」で</span><br>
+        <span class="gold-text">月商が2倍になった人間が</span><br>
+        <span class="text-white">実際にいる。</span>
+      </h1>
+
+      <!-- Sub copy -->
+      <p class="text-gray-300 text-base sm:text-lg md:text-xl leading-relaxed max-w-3xl mx-auto mb-4 fade-in">
+        成功率90%以上。20個以上のビジネスを同時に回す竹之内社長が、<br class="hidden md:block">
+        あなたのビジネスに<span class="text-gold-400 font-bold">「勝てる情報」</span>を直接届けるオンラインサロン。
+      </p>
+      <div class="flex flex-wrap justify-center gap-2 mb-10 fade-in">
+        <span class="text-gray-300 text-xs sm:text-sm bg-dark-700/60 border border-dark-500 px-3 py-1 rounded-full">BizMind AI 24時間質問し放題</span>
+        <span class="text-gray-300 text-xs sm:text-sm bg-dark-700/60 border border-dark-500 px-3 py-1 rounded-full">投資機会あり</span>
+        <span class="text-gray-300 text-xs sm:text-sm bg-dark-700/60 border border-dark-500 px-3 py-1 rounded-full">営業チーム参加可</span>
+        <span class="text-gray-300 text-xs sm:text-sm bg-dark-700/60 border border-dark-500 px-3 py-1 rounded-full">元55万円の塾が無料</span>
+      </div>
+
+      <!-- CTA Button -->
+      <div class="fade-in">
+        <a href="#entry" class="cta-btn cta-pulse inline-block text-dark-900 font-bold text-lg md:text-xl px-10 py-5 rounded-full">
+          今すぐ参加して「勝てる環境」を手に入れる
+        </a>
+        <p class="text-gray-500 text-xs mt-4">※ 月額11,000円（1日たった367円）/ いつでも退会可能</p>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="absolute bottom-8 left-1/2 -translate-x-1/2 animate-bounce">
+      <svg class="w-6 h-6 text-gold-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- YouTube動画セクション -->
+  <!-- ============================================ -->
+  <section class="py-12 sm:py-16 bg-dark-900">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 text-center">
+      <p class="text-gold-400 text-sm tracking-widest mb-4 fade-in">MOVIE</p>
+      <h2 class="text-xl sm:text-2xl md:text-3xl font-bold mb-8 fade-in">
+        「なぜ月11,000円なのか」<span class="text-gold-400">竹之内社長が全部話します</span>
+      </h2>
+      <div class="relative w-full aspect-video rounded-2xl overflow-hidden shadow-2xl fade-in" style="box-shadow: 0 0 40px rgba(184, 134, 11, 0.2);">
+        <iframe
+          class="absolute inset-0 w-full h-full"
+          src="https://www.youtube.com/embed/PctZIlduNSI"
+          title="竹之内社長オンラインサロン募集開始"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen
+          loading="lazy"
+        ></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- 問題提起 -->
+  <!-- ============================================ -->
+  <section class="py-16 sm:py-20 md:py-28 bg-dark-800">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6">
+      <h2 class="text-2xl sm:text-3xl md:text-4xl font-bold text-center mb-12 fade-in">
+        これだけやっても、<span class="text-gold-400">なぜ結果が出ないのか。</span><br>心当たりはありませんか？
+      </h2>
+
+      <div class="space-y-4 sm:space-y-6 fade-in">
+        <div class="flex items-start gap-3 sm:gap-4 bg-dark-700/50 rounded-xl p-4 sm:p-6 border border-dark-600">
+          <span class="text-red-400 text-xl sm:text-2xl mt-0.5 shrink-0">&#10005;</span>
+          <p class="text-gray-200 text-sm sm:text-base md:text-lg leading-relaxed">
+            ビジネス書を100冊読んだ。YouTubeも毎日観ている。<br>
+            <span class="text-gray-400">でも、売上は1円も変わっていない。</span>
+          </p>
+        </div>
+
+        <div class="flex items-start gap-3 sm:gap-4 bg-dark-700/50 rounded-xl p-4 sm:p-6 border border-dark-600">
+          <span class="text-red-400 text-xl sm:text-2xl mt-0.5 shrink-0">&#10005;</span>
+          <p class="text-gray-200 text-sm sm:text-base md:text-lg leading-relaxed">
+            起業したい気持ちはある。アイデアもある。<br>
+            <span class="text-gray-400">でも「本当にこれで大丈夫か？」と聞ける相手がいない。</span>
+          </p>
+        </div>
+
+        <div class="flex items-start gap-3 sm:gap-4 bg-dark-700/50 rounded-xl p-4 sm:p-6 border border-dark-600">
+          <span class="text-red-400 text-xl sm:text-2xl mt-0.5 shrink-0">&#10005;</span>
+          <p class="text-gray-200 text-sm sm:text-base md:text-lg leading-relaxed">
+            経営者の交流会に行ってみた。名刺は増えた。<br>
+            <span class="text-gray-400">でもビジネスには何も繋がらなかった。</span>
+          </p>
+        </div>
+
+        <div class="flex items-start gap-3 sm:gap-4 bg-dark-700/50 rounded-xl p-4 sm:p-6 border border-dark-600">
+          <span class="text-red-400 text-xl sm:text-2xl mt-0.5 shrink-0">&#10005;</span>
+          <p class="text-gray-200 text-sm sm:text-base md:text-lg leading-relaxed">
+            他のオンラインサロンに入った。月額を払い続けた。<br>
+            <span class="text-gray-400">でも「動画を観るだけ」で、主催者には一度も相談できなかった。</span>
+          </p>
+        </div>
+
+        <div class="flex items-start gap-3 sm:gap-4 bg-dark-700/50 rounded-xl p-4 sm:p-6 border border-dark-600">
+          <span class="text-red-400 text-xl sm:text-2xl mt-0.5 shrink-0">&#10005;</span>
+          <p class="text-gray-200 text-sm sm:text-base md:text-lg leading-relaxed">
+            営業が苦手。いい商品を作っても売れない。<br>
+            <span class="text-gray-400">「営業力さえあれば...」と思いながら、何も変えられていない。</span>
+          </p>
+        </div>
+      </div>
+
+      <div class="mt-12 text-center fade-in">
+        <p class="text-gray-300 text-base sm:text-lg md:text-xl leading-relaxed">
+          実は、ビジネスで結果が出ない人の<span class="text-gold-400 font-bold">9割</span>は<br>
+          「能力がない」のでもなく、「努力が足りない」のでもなく、<br>
+          <span class="text-white font-bold text-lg sm:text-xl md:text-2xl">「1人の勝てる経営者のそばにいなかった」だけです。</span>
+        </p>
+      </div>
+
+      <!-- CTA after 問題提起 -->
+      <div class="mt-12 text-center fade-in">
+        <a href="#entry" class="cta-btn inline-block text-dark-900 font-bold text-sm sm:text-base px-8 py-4 rounded-full">
+          「正しい環境」を月11,000円で今すぐ手に入れる
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- 解決策 -->
+  <!-- ============================================ -->
+  <section class="py-16 sm:py-20 md:py-28 bg-dark-900">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 text-center">
+      <p class="text-gold-400 text-sm tracking-widest mb-4 fade-in">SOLUTION</p>
+      <h2 class="text-2xl sm:text-3xl md:text-4xl font-bold mb-8 fade-in">
+        必要なのは、<span class="gold-text">勝てる経営者が「正解を教えてくれる場所」</span>に<br>
+        入ること。それだけです。
+      </h2>
+
+      <div class="text-gray-300 text-sm sm:text-base md:text-lg leading-relaxed max-w-3xl mx-auto mb-8 space-y-5 fade-in">
+        <p>
+          20個以上のビジネスを経営し、そのうち<span class="text-gold-400 font-bold">90%以上を成功</span>させてきた竹之内社長。10年以上研究し続けた営業ノウハウ。令和の虎での投資実績。その全てのナレッジと人脈を、月額11,000円であなたに開放します。
+        </p>
+        <p class="text-white font-semibold border-l-2 border-gold-600 pl-4">
+          これは、動画を観るだけのサロンではありません。
+        </p>
+        <ul class="space-y-2 text-left">
+          <li class="flex items-center gap-2"><span class="text-gold-400">&#10003;</span> 竹之内社長に<span class="text-gold-400 font-bold">直接質問</span>できます</li>
+          <li class="flex items-center gap-2"><span class="text-gold-400">&#10003;</span> あなたのビジネスを<span class="text-gold-400 font-bold">直接プレゼン</span>できます</li>
+          <li class="flex items-center gap-2"><span class="text-gold-400">&#10003;</span> すぐに稼げる<span class="text-gold-400 font-bold">営業チーム</span>に参加できます</li>
+          <li class="flex items-center gap-2"><span class="text-gold-400">&#10003;</span> 成功者AIに<span class="text-gold-400 font-bold">24時間</span>質問できます</li>
+        </ul>
+        <p>「情報を得る」のではなく、<span class="text-white font-bold">「結果を出す」ための全てが揃っている場所</span>です。</p>
+      </div>
+
+      <div class="mt-10 fade-in">
+        <a href="#entry" class="cta-btn inline-block text-dark-900 font-bold text-sm sm:text-base px-8 py-4 rounded-full">
+          「結果を出す」16特典の全貌を今すぐ確認する
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- ============================================ -->
+  <!-- 実績・数字 -->
+  <!-- ============================================ -->
+  <section class="py-16 sm:py-20 md:py-24 bg-dark-900 relative overflow-hidden">
+    <div class="absolute inset-0 opacity-5" style="background: radial-gradient(ellipse at center, #B8860B 0%, transparent 70%);"></div>
+    <div class="relative z-10 max-w-5xl mx-auto px-4 sm:px-6">
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-6 sm:gap-8 text-center">
+        <div class="fade-in">
+          <p class="stat-number text-3xl sm:text-4xl md:text-5xl font-black">20+</p>
+          <p class="text-gray-400 text-xs sm:text-sm mt-3 tracking-wide">経営ビジネス数</p>
+          <p class="text-gray-500 text-xs mt-1 hidden sm:block">全分野のノウハウがあなたに届く</p>
+        </div>
+        <div class="fade-in">
+          <p class="stat-number text-3xl sm:text-4xl md:text-5xl font-black">90%</p>
+          <p class="text-gray-400 text-xs sm:text-sm mt-3 tracking-wide">事業成功率</p>
+          <p class="text-gray-500 text-xs mt-1 hidden sm:block">10回挑戦して9回勝つ思考回路</p>
+        </div>
+        <div class="fade-in">
+          <p class="stat-number text-3xl sm:text-4xl md:text-5xl font-black">10年+</p>
+          <p class="text-gray-400 text-xs sm:text-sm mt-3 tracking-wide">営業研究歴</p>
+          <p class="text-gray-500 text-xs mt-1 hidden sm:block">売れない悩みを根本から解決</p>
+        </div>
+        <div class="fade-in">
+          <p class="stat-number text-3xl sm:text-4xl md:text-5xl font-black">365日</p>
+          <p class="text-gray-400 text-xs sm:text-sm mt-3 tracking-wide">24時間質問対応</p>
+          <p class="text-gray-500 text-xs mt-1 hidden sm:block">深夜の悩みも翌朝には解決</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- ============================================ -->
+  <!-- 強みの列挙（5つ） -->
+  <!-- ============================================ -->
+  <section class="py-16 sm:py-20 md:py-28 bg-dark-800">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6">
+      <p class="text-gold-400 text-sm tracking-widest text-center mb-4 fade-in">WHY THIS SALON</p>
+      <h2 class="text-2xl sm:text-3xl md:text-4xl font-bold text-center mb-12 sm:mb-16 fade-in">
+        「動画を観るだけ」のサロンとは<span class="text-gold-400">根本的に違う5つのこと</span>
+      </h2>
+
+      <div class="space-y-6 sm:space-y-8">
+        <!-- 強み1 -->
+        <div class="feature-card bg-dark-700/60 border border-dark-600 rounded-2xl p-5 sm:p-8 fade-in">
+          <div class="flex items-start gap-4 sm:gap-6">
+            <span class="text-gold-400 text-3xl sm:text-4xl font-black shrink-0">01</span>
+            <div>
+              <h3 class="text-lg sm:text-xl md:text-2xl font-bold mb-3">
+                <span class="text-gold-400">成功率90%超</span>の「勝てるビジネス情報」を会員限定で先行共有
+              </h3>
+              <p class="text-gray-300 text-sm sm:text-base leading-relaxed">
+                竹之内社長が20以上の事業を成功させてきた情報ネットワークから、まだ世に出ていない「儲かるビジネス情報」を1ヶ月前に先行共有。フランチャイズチャンネル等の最新情報もいち早くキャッチできます。<span class="text-gold-400 font-semibold">他のサロンでは絶対に手に入らない「勝率を上げる情報」</span>が、あなたのビジネス判断を変えます。
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 強み2 -->
+        <div class="feature-card bg-dark-700/60 border border-dark-600 rounded-2xl p-5 sm:p-8 fade-in">
+          <div class="flex items-start gap-4 sm:gap-6">
+            <span class="text-gold-400 text-3xl sm:text-4xl font-black shrink-0">02</span>
+            <div>
+              <h3 class="text-lg sm:text-xl md:text-2xl font-bold mb-3">
+                竹之内社長に<span class="text-gold-400">直接プレゼン</span>できる「1人令和の虎」
+              </h3>
+              <p class="text-gray-300 text-sm sm:text-base leading-relaxed">
+                あなたのビジネスアイデアを竹之内社長に直接プレゼンできます。良いアイデアには<span class="text-gold-400 font-semibold">投資や投資家紹介、ビジネスマッチング</span>の可能性も。通常なら出会うことすらできない経営者から直接フィードバックをもらえる。これだけで月額の何倍もの価値があります。
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 強み3 -->
+        <div class="feature-card bg-dark-700/60 border border-dark-600 rounded-2xl p-5 sm:p-8 fade-in relative overflow-hidden">
+          <div class="absolute inset-0 opacity-10" style="background-image: url('images/ai-tech.jpg'); background-size: cover; background-position: center;"></div>
+          <div class="relative z-10 flex items-start gap-4 sm:gap-6">
+            <span class="text-gold-400 text-3xl sm:text-4xl font-black shrink-0">03</span>
+            <div>
+              <h3 class="text-lg sm:text-xl md:text-2xl font-bold mb-3">
+                業界初。成功者のAI<span class="text-gold-400">「BizMind AI」</span>に24時間質問し放題
+              </h3>
+              <p class="text-gray-300 text-sm sm:text-base leading-relaxed">
+                光通信元No.2の山本浩二社長、青沙社長、ノンタイトル青木社長、レト井口社長... 各業界のトップランナーにインタビューし、その思考回路をAIに落とし込んだ<span class="text-gold-400 font-semibold">世界に1つだけのシステム</span>。深夜2時に浮かんだビジネスの疑問も、成功者の視点で即座に回答が返ってきます。普通のChatGPTとは次元が違います。
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 強み4 -->
+        <div class="feature-card bg-dark-700/60 border border-dark-600 rounded-2xl p-5 sm:p-8 fade-in">
+          <div class="flex items-start gap-4 sm:gap-6">
+            <span class="text-gold-400 text-3xl sm:text-4xl font-black shrink-0">04</span>
+            <div>
+              <h3 class="text-lg sm:text-xl md:text-2xl font-bold mb-3">
+                10年研究した<span class="text-gold-400">営業ノウハウ</span>+すぐ稼げる営業チーム
+              </h3>
+              <p class="text-gray-300 text-sm sm:text-base leading-relaxed">
+                営業力アップ講座、論理的思考力アップ講座を毎月ZOOMでライブ開催。「いい商品なのに売れない」を終わらせます。さらに、すぐに稼げる商品を準備した<span class="text-gold-400 font-semibold">営業チームにも無料で参加可能</span>。月5-10万から始めて、<span class="text-gold-400 font-semibold">月150-200万を稼ぐメンバー</span>も出ています。
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 強み5 -->
+        <div class="feature-card bg-dark-700/60 border border-dark-600 rounded-2xl p-5 sm:p-8 fade-in">
+          <div class="flex items-start gap-4 sm:gap-6">
+            <span class="text-gold-400 text-3xl sm:text-4xl font-black shrink-0">05</span>
+            <div>
+              <h3 class="text-lg sm:text-xl md:text-2xl font-bold mb-3">
+                <span class="text-gold-400">通常月55,000円のコンサル</span>が月11,000円。質問は24時間365日
+              </h3>
+              <p class="text-gray-300 text-sm sm:text-base leading-relaxed">
+                月1-2回、1.5~2時間のZOOM質問会で竹之内社長に直接相談できるだけでなく、チャットでいつでも質問し放題。さらに、<span class="text-gold-400 font-semibold">元55万円の竹之内塾（全12回）もオートウェビナーで無料受講可能</span>。「動画を観るだけ」のサロンとは、提供する価値の桁が違います。
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- CTA -->
+      <div class="mt-12 sm:mt-16 text-center fade-in">
+        <a href="#entry" class="cta-btn inline-block text-dark-900 font-bold text-sm sm:text-base md:text-lg px-8 py-4 rounded-full">
+          成功率90%の現役社長を今日から「使い倒す」
+        </a>
+        <p class="text-gray-500 text-xs mt-3">※ 1日あたりたった367円。コーヒー1杯分の投資です。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- 全特典一覧 -->
+  <!-- ============================================ -->
+  <section class="py-16 sm:py-20 md:py-28 bg-dark-900">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6">
+      <p class="text-gold-400 text-sm tracking-widest text-center mb-4 fade-in">ALL BENEFITS</p>
+      <h2 class="text-2xl sm:text-3xl md:text-4xl font-bold text-center mb-4 fade-in">
+        サロン会員が受け取れる<span class="text-gold-400">全16特典</span>
+      </h2>
+      <p class="text-gray-400 text-center mb-10 sm:mb-12 fade-in">月額11,000円（年払い132,000円）で、これら全てが手に入ります。</p>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-4 fade-in">
+        <div class="flex items-start gap-3 bg-dark-800/80 rounded-lg p-3 sm:p-4 border border-dark-700">
+          <span class="text-gold-400 font-bold shrink-0 text-sm">01</span>
+          <div>
+            <p class="font-semibold text-white text-sm sm:text-base">儲かるビジネス情報の先行共有</p>
+            <p class="text-gray-400 text-xs sm:text-sm">最新ビジネス情報を1ヶ月前に限定公開</p>
+          </div>
+        </div>
+        <div class="flex items-start gap-3 bg-dark-800/80 rounded-lg p-3 sm:p-4 border border-gold-700/50 relative overflow-hidden">
+          <div class="absolute inset-0 bg-gradient-to-r from-gold-900/20 to-transparent pointer-events-none"></div>
+          <span class="text-gold-400 font-bold shrink-0 text-sm relative z-10">02</span>
+          <div class="relative z-10">
+            <p class="font-semibold text-gold-300 text-sm sm:text-base flex items-center gap-2">1人令和の虎（ビジネスプレゼン）<span class="text-xs bg-gold-500 text-dark-900 font-bold px-2 py-0.5 rounded">注目</span></p>
+            <p class="text-gray-400 text-xs sm:text-sm">竹之内社長に直接プレゼン&投資機会</p>
+          </div>
+        </div>
+        <div class="flex items-start gap-3 bg-dark-800/80 rounded-lg p-3 sm:p-4 border border-dark-700">
+          <span class="text-gold-400 font-bold shrink-0 text-sm">03</span>
+          <div>
+            <p class="font-semibold text-white text-sm sm:text-base">論理的思考力アップ講座</p>
+            <p class="text-gray-400 text-xs sm:text-sm">毎月ライブで論理的思考を鍛える</p>
+          </div>
+        </div>
+        <div class="flex items-start gap-3 bg-dark-800/80 rounded-lg p-3 sm:p-4 border border-dark-700">
+          <span class="text-gold-400 font-bold shrink-0 text-sm">04</span>
+          <div>
+            <p class="font-semibold text-white text-sm sm:text-base">営業能力アップ講座</p>
+            <p class="text-gray-400 text-xs sm:text-sm">ZOOMで営業力を飛躍的に向上</p>
+          </div>
+        </div>
+        <div class="flex items-start gap-3 bg-dark-800/80 rounded-lg p-3 sm:p-4 border border-gold-700/50 relative overflow-hidden">
+          <div class="absolute inset-0 bg-gradient-to-r from-gold-900/20 to-transparent pointer-events-none"></div>
+          <span class="text-gold-400 font-bold shrink-0 text-sm relative z-10">05</span>
+          <div class="relative z-10">
+            <p class="font-semibold text-gold-300 text-sm sm:text-base flex items-center gap-2">BizMind AI（成功者AIロボット）<span class="text-xs bg-gold-500 text-dark-900 font-bold px-2 py-0.5 rounded">人気No.1</span></p>
+            <p class="text-gray-400 text-xs sm:text-sm">各業界の成功者に24時間質問し放題</p>
+          </div>
+        </div>
+        <div class="flex items-start gap-3 bg-dark-800/80 rounded-lg p-3 sm:p-4 border border-dark-700">
+          <span class="text-gold-400 font-bold shrink-0 text-sm">06</span>
+          <div>
+            <p class="font-semibold text-white text-sm sm:text-base">MyGPT / GPTs講座</p>
+            <p class="text-gray-400 text-xs sm:text-sm">GPT作成講座をサロン会員価格で受講</p>
+          </div>
+        </div>
+        <div class="flex items-start gap-3 bg-dark-800/80 rounded-lg p-3 sm:p-4 border border-dark-700">
+          <span class="text-gold-400 font-bold shrink-0 text-sm">07</span>
+          <div>
+            <p class="font-semibold text-white text-sm sm:text-base">月1-2回のZOOM質問会</p>
+            <p class="text-gray-400 text-xs sm:text-sm">竹之内社長に直接質問、1.5~2時間</p>
+          </div>
+        </div>
+        <div class="flex items-start gap-3 bg-dark-800/80 rounded-lg p-3 sm:p-4 border border-dark-700">
+          <span class="text-gold-400 font-bold shrink-0 text-sm">08</span>
+          <div>
+            <p class="font-semibold text-white text-sm sm:text-base">チャットで質問し放題</p>
+            <p class="text-gray-400 text-xs sm:text-sm">24時間365日、通常55,000円/月が11,000円</p>
+          </div>
+        </div>
+        <div class="flex items-start gap-3 bg-dark-800/80 rounded-lg p-3 sm:p-4 border border-dark-700">
+          <span class="text-gold-400 font-bold shrink-0 text-sm">09</span>
+          <div>
+            <p class="font-semibold text-white text-sm sm:text-base">特別セミナー</p>
+            <p class="text-gray-400 text-xs sm:text-sm">サロン限定の特別セミナーに参加</p>
+          </div>
+        </div>
+        <div class="flex items-start gap-3 bg-dark-800/80 rounded-lg p-3 sm:p-4 border border-dark-700">
+          <span class="text-gold-400 font-bold shrink-0 text-sm">10</span>
+          <div>
+            <p class="font-semibold text-white text-sm sm:text-base">実践型イベント</p>
+            <p class="text-gray-400 text-xs sm:text-sm">学ぶだけでなく、実践で身につける</p>
+          </div>
+        </div>
+        <div class="flex items-start gap-3 bg-dark-800/80 rounded-lg p-3 sm:p-4 border border-dark-700">
+          <span class="text-gold-400 font-bold shrink-0 text-sm">11</span>
+          <div>
+            <p class="font-semibold text-white text-sm sm:text-base">オフ会（定期食事会）</p>
+            <p class="text-gray-400 text-xs sm:text-sm">メンバー同士のリアルな繋がりを構築</p>
+          </div>
+        </div>
+        <div class="flex items-start gap-3 bg-dark-800/80 rounded-lg p-3 sm:p-4 border border-dark-700">
+          <span class="text-gold-400 font-bold shrink-0 text-sm">12</span>
+          <div>
+            <p class="font-semibold text-white text-sm sm:text-base">サンクスギフトアプリでの交流</p>
+            <p class="text-gray-400 text-xs sm:text-sm">掲示板交流、コイン送付、ポイント制度</p>
+          </div>
+        </div>
+        <div class="flex items-start gap-3 bg-dark-800/80 rounded-lg p-3 sm:p-4 border border-dark-700">
+          <span class="text-gold-400 font-bold shrink-0 text-sm">13</span>
+          <div>
+            <p class="font-semibold text-white text-sm sm:text-base">プレゼンスキル磨き</p>
+            <p class="text-gray-400 text-xs sm:text-sm">営業トークを竹之内社長が直接フィードバック</p>
+          </div>
+        </div>
+        <div class="flex items-start gap-3 bg-dark-800/80 rounded-lg p-3 sm:p-4 border border-gold-700/50 relative overflow-hidden">
+          <div class="absolute inset-0 bg-gradient-to-r from-gold-900/20 to-transparent pointer-events-none"></div>
+          <span class="text-gold-400 font-bold shrink-0 text-sm relative z-10">14</span>
+          <div class="relative z-10">
+            <p class="font-semibold text-gold-300 text-sm sm:text-base flex items-center gap-2">竹之内塾オートウェビナー<span class="text-xs bg-gold-500 text-dark-900 font-bold px-2 py-0.5 rounded">55万円相当</span></p>
+            <p class="text-gray-400 text-xs sm:text-sm">元55万円の塾（全12回）を無料で受講可能</p>
+          </div>
+        </div>
+        <div class="flex items-start gap-3 bg-dark-800/80 rounded-lg p-3 sm:p-4 border border-dark-700">
+          <span class="text-gold-400 font-bold shrink-0 text-sm">15</span>
+          <div>
+            <p class="font-semibold text-white text-sm sm:text-base">営業チーム参加（無料）</p>
+            <p class="text-gray-400 text-xs sm:text-sm">すぐ稼げる商品を準備。月5万~200万の実績</p>
+          </div>
+        </div>
+        <div class="flex items-start gap-3 bg-dark-800/80 rounded-lg p-3 sm:p-4 border border-dark-700">
+          <span class="text-gold-400 font-bold shrink-0 text-sm">16</span>
+          <div>
+            <p class="font-semibold text-white text-sm sm:text-base">ワクワク企画提案</p>
+            <p class="text-gray-400 text-xs sm:text-sm">掲示板で企画提案、採用される可能性あり</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- CTA -->
+      <div class="mt-10 sm:mt-12 text-center fade-in">
+        <p class="text-gray-300 text-sm sm:text-base mb-4">
+          これら<span class="text-gold-400 font-bold">全16特典</span>が月額11,000円で手に入ります
+        </p>
+        <a href="#entry" class="cta-btn inline-block text-dark-900 font-bold text-sm sm:text-base px-8 py-4 rounded-full">
+          今すぐ全特典を受け取る
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- お客様の声（5人に増強、ビフォーアフター構造） -->
+  <!-- ============================================ -->
+  <section class="py-16 sm:py-20 md:py-28 bg-dark-800">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6">
+      <p class="text-gold-400 text-sm tracking-widest text-center mb-4 fade-in">MEMBER'S VOICE</p>
+      <h2 class="text-2xl sm:text-3xl md:text-4xl font-bold text-center mb-4 fade-in">
+        サロンメンバーの<span class="text-gold-400">リアルな声</span>
+      </h2>
+      <p class="text-gray-400 text-center text-sm mb-12 sm:mb-16 fade-in">
+        <span class="inline-flex items-center gap-1.5 bg-emerald-900/30 border border-emerald-600/50 text-emerald-400 text-xs px-3 py-1 rounded-full">
+          <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+          入会実績確認済み
+        </span>
+      </p>
+
+      <div class="space-y-6 sm:space-y-8">
+        <!-- Voice 1 -->
+        <div class="bg-dark-700/60 border border-dark-600 rounded-2xl p-5 sm:p-8 fade-in">
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-10 h-10 sm:w-12 sm:h-12 bg-gradient-to-br from-blue-500 to-blue-700 rounded-full flex items-center justify-center text-white font-black text-sm sm:text-base shrink-0">T</div>
+            <div class="flex-1 min-w-0">
+              <p class="font-semibold text-sm sm:text-base">T.K さん</p>
+              <p class="text-gray-400 text-xs sm:text-sm">30代 / 飲食店経営</p>
+              <div class="flex gap-0.5 mt-0.5">
+                <span class="text-gold-400 text-xs">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+              </div>
+            </div>
+            <div class="shrink-0 bg-gold-500/10 border border-gold-500/30 rounded-lg px-2 py-1 text-center">
+              <p class="text-gold-400 text-xs font-black">月商</p>
+              <p class="text-gold-300 text-sm font-black">2倍</p>
+            </div>
+          </div>
+          <div class="space-y-3">
+            <p class="text-gray-400 text-xs sm:text-sm"><span class="text-red-400 font-semibold">Before:</span> 月商300万円で頭打ち。他のサロンは動画が送られてくるだけだった。</p>
+            <p class="text-gray-200 text-sm sm:text-base leading-relaxed">
+              「竹之内サロンは<span class="text-gold-400 font-semibold">直接質問できるのが全然違う</span>。ZOOM質問会で自分のビジネスについて相談したら、たった1つのアドバイスで集客方法を変えて月商600万円に。マジで人生変わりました。」
+            </p>
+            <p class="text-gold-400 text-xs sm:text-sm font-semibold">After: 月商300万 → 600万（2倍）</p>
+          </div>
+        </div>
+
+        <!-- Voice 2 -->
+        <div class="bg-dark-700/60 border border-dark-600 rounded-2xl p-5 sm:p-8 fade-in">
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-10 h-10 sm:w-12 sm:h-12 bg-gradient-to-br from-emerald-500 to-emerald-700 rounded-full flex items-center justify-center text-white font-black text-sm sm:text-base shrink-0">S</div>
+            <div class="flex-1 min-w-0">
+              <p class="font-semibold text-sm sm:text-base">S.M さん</p>
+              <p class="text-gray-400 text-xs sm:text-sm">40代 / 会社員（副業中）</p>
+              <div class="flex gap-0.5 mt-0.5">
+                <span class="text-gold-400 text-xs">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+              </div>
+            </div>
+            <div class="shrink-0 bg-gold-500/10 border border-gold-500/30 rounded-lg px-2 py-1 text-center">
+              <p class="text-gold-400 text-xs font-black">副収入</p>
+              <p class="text-gold-300 text-sm font-black">月30万</p>
+            </div>
+          </div>
+          <div class="space-y-3">
+            <p class="text-gray-400 text-xs sm:text-sm"><span class="text-red-400 font-semibold">Before:</span> 副業に興味はあるが何から始めていいか分からない。営業経験ゼロ。</p>
+            <p class="text-gray-200 text-sm sm:text-base leading-relaxed">
+              「営業チームに参加して2ヶ月目で<span class="text-gold-400 font-semibold">月10万円の副収入</span>を達成。営業未経験だったけど、講座で教えてもらった通りにやったら結果が出た。今は月30万ペース。サロン月額の元は初月で取れました。」
+            </p>
+            <p class="text-gold-400 text-xs sm:text-sm font-semibold">After: 副収入ゼロ → 月30万円</p>
+          </div>
+        </div>
+
+        <!-- Voice 3 -->
+        <div class="bg-dark-700/60 border border-dark-600 rounded-2xl p-5 sm:p-8 fade-in">
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-10 h-10 sm:w-12 sm:h-12 bg-gradient-to-br from-purple-500 to-purple-700 rounded-full flex items-center justify-center text-white font-black text-sm sm:text-base shrink-0">Y</div>
+            <div class="flex-1 min-w-0">
+              <p class="font-semibold text-sm sm:text-base">Y.H さん</p>
+              <p class="text-gray-400 text-xs sm:text-sm">20代 / 起業準備中</p>
+              <div class="flex gap-0.5 mt-0.5">
+                <span class="text-gold-400 text-xs">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+              </div>
+            </div>
+            <div class="shrink-0 bg-gold-500/10 border border-gold-500/30 rounded-lg px-2 py-1 text-center">
+              <p class="text-gold-400 text-xs font-black">起業</p>
+              <p class="text-gold-300 text-sm font-black">準備完了</p>
+            </div>
+          </div>
+          <div class="space-y-3">
+            <p class="text-gray-400 text-xs sm:text-sm"><span class="text-red-400 font-semibold">Before:</span> 起業したいがアイデアの壁打ち相手がいない。深夜に悩むことが多い。</p>
+            <p class="text-gray-200 text-sm sm:text-base leading-relaxed">
+              「BizMind AIが衝撃でした。深夜に事業計画で悩んでた時、<span class="text-gold-400 font-semibold">成功者の視点でアドバイスが返ってくる</span>のは感動した。しかも1人令和の虎でプレゼンしたら、竹之内社長から事業パートナーを紹介してもらえた。これだけでもサロンの価値は計り知れない。」
+            </p>
+            <p class="text-gold-400 text-xs sm:text-sm font-semibold">After: アイデア止まり → 事業パートナー確保、起業準備完了</p>
+          </div>
+        </div>
+
+        <!-- Voice 4 -->
+        <div class="bg-dark-700/60 border border-dark-600 rounded-2xl p-5 sm:p-8 fade-in">
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-10 h-10 sm:w-12 sm:h-12 bg-gradient-to-br from-rose-500 to-rose-700 rounded-full flex items-center justify-center text-white font-black text-sm sm:text-base shrink-0">A</div>
+            <div class="flex-1 min-w-0">
+              <p class="font-semibold text-sm sm:text-base">A.N さん</p>
+              <p class="text-gray-400 text-xs sm:text-sm">30代 / フリーランス（Web制作）</p>
+              <div class="flex gap-0.5 mt-0.5">
+                <span class="text-gold-400 text-xs">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+              </div>
+            </div>
+            <div class="shrink-0 bg-gold-500/10 border border-gold-500/30 rounded-lg px-2 py-1 text-center">
+              <p class="text-gold-400 text-xs font-black">単価</p>
+              <p class="text-gold-300 text-sm font-black">3倍</p>
+            </div>
+          </div>
+          <div class="space-y-3">
+            <p class="text-gray-400 text-xs sm:text-sm"><span class="text-red-400 font-semibold">Before:</span> 技術はあるが営業が苦手で月20万円が限界。値上げもできない。</p>
+            <p class="text-gray-200 text-sm sm:text-base leading-relaxed">
+              「営業力アップ講座を受けて、<span class="text-gold-400 font-semibold">提案の仕方を根本から変えた</span>。竹之内社長は話が上手いし褒め上手で、気づいたらこちらもプレゼンが上手くなっている。単価が3倍になって月60万円を超えた。オフ会での人脈も案件に繋がっている。」
+            </p>
+            <p class="text-gold-400 text-xs sm:text-sm font-semibold">After: 月20万円 → 月60万円（3倍）</p>
+          </div>
+        </div>
+
+        <!-- Voice 5（追加） -->
+        <div class="bg-dark-700/60 border border-dark-600 rounded-2xl p-5 sm:p-8 fade-in">
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-10 h-10 sm:w-12 sm:h-12 bg-gradient-to-br from-amber-500 to-amber-700 rounded-full flex items-center justify-center text-white font-black text-sm sm:text-base shrink-0">M</div>
+            <div class="flex-1 min-w-0">
+              <p class="font-semibold text-sm sm:text-base">M.T さん</p>
+              <p class="text-gray-400 text-xs sm:text-sm">50代 / 中小企業経営者</p>
+              <div class="flex gap-0.5 mt-0.5">
+                <span class="text-gold-400 text-xs">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+              </div>
+            </div>
+            <div class="shrink-0 bg-gold-500/10 border border-gold-500/30 rounded-lg px-2 py-1 text-center">
+              <p class="text-gold-400 text-xs font-black">年商</p>
+              <p class="text-gold-300 text-sm font-black">1.6倍</p>
+            </div>
+          </div>
+          <div class="space-y-3">
+            <p class="text-gray-400 text-xs sm:text-sm"><span class="text-red-400 font-semibold">Before:</span> 年商5,000万で3年間停滞。新規事業のアイデアが出てこない。</p>
+            <p class="text-gray-200 text-sm sm:text-base leading-relaxed">
+              「50代で今更オンラインサロンなんて...と思っていたけど、<span class="text-gold-400 font-semibold">竹之内社長から教えてもらったビジネス情報で新規事業を立ち上げ</span>、半年で年商8,000万のペースに。VIPにも申し込んで、旅行で他の経営者とも深い話ができる。年齢関係なく学べる場所です。」
+            </p>
+            <p class="text-gold-400 text-xs sm:text-sm font-semibold">After: 年商5,000万で停滞 → 8,000万ペース</p>
+          </div>
+        </div>
+      </div>
+
+      <p class="text-gray-500 text-xs text-center mt-6 fade-in">※ 個人の感想であり、成果を保証するものではありません。</p>
+
+      <!-- CTA -->
+      <div class="mt-10 sm:mt-12 text-center fade-in">
+        <a href="#entry" class="cta-btn inline-block text-dark-900 font-bold text-sm sm:text-base md:text-lg px-8 py-4 rounded-full">
+          次の「成功事例」になる。今すぐ参加する
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- スペシャルインタビュー -->
+  <!-- ============================================ -->
+  <section class="py-16 sm:py-20 md:py-28 bg-dark-900">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6">
+      <p class="text-gold-400 text-sm tracking-widest text-center mb-4 fade-in">SPECIAL INTERVIEW</p>
+      <h2 class="text-2xl sm:text-3xl md:text-4xl font-bold text-center mb-4 fade-in">
+        「たった1つのアドバイス」が<br>
+        <span class="text-gold-400">月商を300万から600万に変えた</span>
+      </h2>
+      <p class="text-gray-400 text-center text-sm sm:text-base mb-12 fade-in">
+        飲食店経営 T.Kさん（30代）に聞いた、サロン入会前後のリアル
+      </p>
+
+      <div class="space-y-8 sm:space-y-10 fade-in">
+        <!-- Q1 -->
+        <div>
+          <p class="text-gold-400 font-bold text-sm sm:text-base mb-3">Q. サロンに入る前、どんな状況でしたか？</p>
+          <div class="text-gray-300 text-sm sm:text-base leading-relaxed space-y-3 pl-4 border-l-2 border-dark-600">
+            <p>「飲食店を経営して6年目。月商300万円で3年以上ずっと頭打ちでした。Instagramも、チラシも、クーポンも、全部試した。でも毎月同じ数字が返ってくる。</p>
+            <p>正直、もう自分のやり方に問題があるとは思えなかったんです。<span class="text-white font-semibold">『これ以上は無理なんじゃないか』って、どこかで諦めていた</span>と思います。</p>
+            <p>他のオンラインサロンにも2つ入っていました。でも毎週動画が届くだけ。コンテンツは面白い。でも、自分の店の話をどこにも相談できない。</p>
+            <p>一番つらかったのは、夜のミーティングが終わった後、数字を見ながら一人で考える時間でした。」</p>
+          </div>
+        </div>
+
+        <!-- Q2 -->
+        <div>
+          <p class="text-gold-400 font-bold text-sm sm:text-base mb-3">Q. 竹之内サロンに入ることを決めた理由は？</p>
+          <div class="text-gray-300 text-sm sm:text-base leading-relaxed space-y-3 pl-4 border-l-2 border-dark-600">
+            <p>「YouTubeで竹之内社長の動画を見ていて、『この人、直接質問できるサロンをやってるんだ』と知ったんです。</p>
+            <p>月11,000円って、他のサロンと比べても高くない。でも正直、また「動画を送られてくるだけ」じゃないかと思っていました。</p>
+            <p>それでも、<span class="text-white font-semibold">『1ヶ月試してダメだったら辞めればいい』</span>と。飲食店の広告費に比べたら、全然リスクじゃない金額でしたし。」</p>
+          </div>
+        </div>
+
+        <!-- Q3 -->
+        <div>
+          <p class="text-gold-400 font-bold text-sm sm:text-base mb-3">Q. 入ってみて、何が一番「違う」と感じましたか？</p>
+          <div class="text-gray-300 text-sm sm:text-base leading-relaxed space-y-3 pl-4 border-l-2 border-dark-600">
+            <p>「ZOOM質問会で、自分の店の話を直接できたことです。それまで誰にも相談できなかった話を、20事業以上を成功させてきた経営者に直接聞ける。この体験は衝撃でした。</p>
+            <p>竹之内社長から言われた言葉を今でも覚えています。</p>
+            <div class="pullquote text-gold-300 text-base sm:text-lg my-4">
+              「Tさんの店、集客の順番が逆ですよ。」
+            </div>
+            <p>その1言で、ずっとやっていた集客の順序を変えました。<span class="text-white font-semibold">たった1つのことを変えただけで、翌月から数字が動き始めた。</span>」</p>
+          </div>
+        </div>
+
+        <!-- Q4 -->
+        <div>
+          <p class="text-gold-400 font-bold text-sm sm:text-base mb-3">Q. 具体的にどう変わりましたか？</p>
+          <div class="text-gray-300 text-sm sm:text-base leading-relaxed space-y-3 pl-4 border-l-2 border-dark-600">
+            <p>「入会から3ヶ月後、月商が500万を超えました。半年後には600万。<span class="text-gold-400 font-bold">2倍</span>です。</p>
+            <p>3年間動かなかった数字が、集客の順番を変えただけで動いた。</p>
+            <p class="text-white font-semibold">自分の問題は『能力がない』のではなく、『正しい視点を持っている人が周りにいなかった』だけだったんだと、今になって分かります。」</p>
+          </div>
+        </div>
+
+        <!-- Q5 -->
+        <div>
+          <p class="text-gold-400 font-bold text-sm sm:text-base mb-3">Q. 迷っている人に、一言お願いします。</p>
+          <div class="text-gray-300 text-sm sm:text-base leading-relaxed space-y-3 pl-4 border-l-2 border-dark-600">
+            <p>「入会する前の自分に言いたいのは、<span class="text-white font-semibold">『もっと早く入ればよかった』</span>のたった1つだけです。</p>
+            <p>月11,000円を高いと感じるなら、その11,000円が回収できない状況を1ヶ月放置することの方がはるかに高くつきます。</p>
+            <p>自分のビジネスについて、本当の意味で相談できる場所が今まで一つもなかったなら、<span class="text-gold-400 font-bold">絶対に後悔しない</span>と思います。」</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- プロフィール -->
+      <div class="mt-10 flex items-center gap-4 bg-dark-800/60 border border-dark-600 rounded-xl p-4 sm:p-6 fade-in">
+        <div class="w-12 h-12 bg-gradient-to-br from-blue-500 to-blue-700 rounded-full flex items-center justify-center text-white font-black shrink-0">T</div>
+        <div>
+          <p class="font-bold text-sm sm:text-base">T.K さん（30代 / 飲食店経営）</p>
+          <p class="text-gold-400 text-xs sm:text-sm font-semibold">入会6ヶ月後: 月商 300万円 → 600万円（前年同月比+100%）</p>
+        </div>
+      </div>
+
+      <p class="text-gray-500 text-xs text-center mt-4">※ 個人の感想であり、成果を保証するものではありません。</p>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- VIPコース -->
+  <!-- ============================================ -->
+  <section class="py-16 sm:py-20 md:py-28 bg-dark-800">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6">
+      <p class="text-gold-400 text-sm tracking-widest text-center mb-4 fade-in">VIP COURSE</p>
+      <h2 class="text-2xl sm:text-3xl md:text-4xl font-bold text-center mb-6 fade-in">
+        成功者だけが知っている<span class="gold-text">「本当の人脈」</span>は、<br>同じ旅に出た人間の間にしか生まれない。
+      </h2>
+      <p class="text-gray-400 text-center mb-10 sm:mb-12 fade-in">
+        会議室ではなく、旅先の夜に交わされた会話が、あなたのビジネスの次のフェーズを決める。<br>
+        <span class="text-gold-400 font-semibold">令和の虎に出演している現役社長たちも、VIPを選んでいる理由がここにあります。</span>
+      </p>
+
+      <div class="vip-glow bg-gradient-to-b from-dark-800 to-dark-700 border-2 border-gold-600 rounded-3xl p-6 sm:p-8 md:p-12 fade-in">
+        <div class="text-center mb-8 sm:mb-10">
+          <span class="inline-block bg-gold-500 text-dark-900 font-bold text-sm px-6 py-2 rounded-full">VIP LIMITED</span>
+        </div>
+
+        <div class="space-y-5 sm:space-y-6">
+          <div class="flex items-start gap-3 sm:gap-4">
+            <span class="text-gold-400 text-lg sm:text-xl shrink-0">&#9733;</span>
+            <div>
+              <h3 class="font-bold text-base sm:text-lg text-gold-300">竹之内社長と旅行（年3回）</h3>
+              <p class="text-gray-300 text-xs sm:text-sm mt-1">国内2回+海外1回。少人数だからこそ生まれる、深い関係性。他のサロンではあり得ない距離感。</p>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-3 sm:gap-4">
+            <span class="text-gold-400 text-lg sm:text-xl shrink-0">&#9733;</span>
+            <div>
+              <h3 class="font-bold text-base sm:text-lg text-gold-300">竹之内社長のスケジュール公開&同行権</h3>
+              <p class="text-gray-300 text-xs sm:text-sm mt-1">YouTube撮影、セミナー、打ち合わせに無料で同行。トップ経営者の「日常」を隣で体感する。</p>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-3 sm:gap-4">
+            <span class="text-gold-400 text-lg sm:text-xl shrink-0">&#9733;</span>
+            <div>
+              <h3 class="font-bold text-base sm:text-lg text-gold-300">ビジネスPR無料</h3>
+              <p class="text-gray-300 text-xs sm:text-sm mt-1">Xでの宣伝、YouTube広告掲載が無料。竹之内社長の影響力であなたのビジネスを拡散。</p>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-3 sm:gap-4">
+            <span class="text-gold-400 text-lg sm:text-xl shrink-0">&#9733;</span>
+            <div>
+              <h3 class="font-bold text-base sm:text-lg text-gold-300">Xプレゼント企画への協賛権</h3>
+              <p class="text-gray-300 text-xs sm:text-sm mt-1">最低10万円からフォロワー増加企画に参加可能。レペゼンとの企画で10-20万人増加の実績。</p>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-3 sm:gap-4">
+            <span class="text-gold-400 text-lg sm:text-xl shrink-0">&#9733;</span>
+            <div>
+              <h3 class="font-bold text-base sm:text-lg text-gold-300">VIP勲章</h3>
+              <p class="text-gray-300 text-xs sm:text-sm mt-1">サロン内でVIP限定の特別な表示。コミュニティ内での存在感が変わります。</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-8 sm:mt-10 text-center">
+          <a href="#entry" class="cta-btn inline-block text-dark-900 font-bold text-sm sm:text-base md:text-lg px-8 py-4 rounded-full">
+            VIPコースの詳細を聞く
+          </a>
+          <p class="text-gray-500 text-xs mt-3">※ VIPコースの料金はお問い合わせください</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- 申し込みの流れ -->
+  <!-- ============================================ -->
+  <section class="py-16 sm:py-20 md:py-28 bg-dark-800">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6">
+      <p class="text-gold-400 text-sm tracking-widest text-center mb-4 fade-in">HOW TO JOIN</p>
+      <h2 class="text-2xl sm:text-3xl md:text-4xl font-bold text-center mb-12 sm:mb-16 fade-in">
+        参加は<span class="text-gold-400">たったの3ステップ</span>
+      </h2>
+
+      <div class="space-y-6 sm:space-y-8">
+        <div class="flex items-start gap-4 sm:gap-6 fade-in">
+          <div class="w-12 h-12 sm:w-14 sm:h-14 bg-gold-500 rounded-full flex items-center justify-center text-dark-900 font-black text-lg sm:text-xl shrink-0">1</div>
+          <div>
+            <h3 class="text-lg sm:text-xl font-bold mb-2">申し込みフォームに入力</h3>
+            <p class="text-gray-300 text-sm sm:text-base">下のボタンから申し込みフォームへ。お名前とメールアドレスを入力するだけ。<span class="text-gold-400 font-semibold">1分で完了</span>します。</p>
+          </div>
+        </div>
+
+        <!-- Arrow connector -->
+        <div class="flex justify-start pl-5 sm:pl-6">
+          <svg class="w-4 h-8 text-gold-600" fill="none" stroke="currentColor" viewBox="0 0 16 32">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 0v28m-6-6l6 6 6-6"/>
+          </svg>
+        </div>
+
+        <div class="flex items-start gap-4 sm:gap-6 fade-in">
+          <div class="w-12 h-12 sm:w-14 sm:h-14 bg-gold-500 rounded-full flex items-center justify-center text-dark-900 font-black text-lg sm:text-xl shrink-0">2</div>
+          <div>
+            <h3 class="text-lg sm:text-xl font-bold mb-2">お支払い手続き</h3>
+            <p class="text-gray-300 text-sm sm:text-base">月払い（11,000円/月）または年払い（132,000円/年）をお選びください。<span class="text-gold-400 font-semibold">年払いなら実質1ヶ月分おトク</span>です。</p>
+          </div>
+        </div>
+
+        <div class="flex justify-start pl-5 sm:pl-6">
+          <svg class="w-4 h-8 text-gold-600" fill="none" stroke="currentColor" viewBox="0 0 16 32">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 0v28m-6-6l6 6 6-6"/>
+          </svg>
+        </div>
+
+        <div class="flex items-start gap-4 sm:gap-6 fade-in">
+          <div class="w-12 h-12 sm:w-14 sm:h-14 bg-gold-500 rounded-full flex items-center justify-center text-dark-900 font-black text-lg sm:text-xl shrink-0">3</div>
+          <div>
+            <h3 class="text-lg sm:text-xl font-bold mb-2">今日から全16特典が使い放題</h3>
+            <p class="text-gray-300 text-sm sm:text-base">決済完了後、<span class="text-gold-400 font-semibold">即日で全ての特典が使えます</span>。BizMind AI、オートウェビナー、チャット質問、営業チーム... 今日から始められます。</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- CTA -->
+      <div class="mt-10 sm:mt-12 text-center fade-in">
+        <a href="#entry" class="cta-btn inline-block text-dark-900 font-bold text-sm sm:text-base px-8 py-4 rounded-full">
+          1分で申し込みを完了する
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- Q&A -->
+  <!-- ============================================ -->
+  <section class="py-16 sm:py-20 md:py-28 bg-dark-900">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6">
+      <p class="text-gold-400 text-sm tracking-widest text-center mb-4 fade-in">FAQ</p>
+      <h2 class="text-2xl sm:text-3xl md:text-4xl font-bold text-center mb-12 sm:mb-16 fade-in">
+        よくある<span class="text-gold-400">ご質問</span>
+      </h2>
+
+      <div class="space-y-3 sm:space-y-4">
+        <!-- Q1 -->
+        <div class="bg-dark-700/60 border border-dark-600 rounded-xl overflow-hidden fade-in">
+          <button class="faq-toggle w-full flex items-center justify-between p-4 sm:p-6 text-left" onclick="toggleFaq(this)">
+            <span class="font-semibold text-sm sm:text-base md:text-lg pr-4">ビジネス初心者でも大丈夫ですか？本当に私でもついていけますか？</span>
+            <svg class="w-5 h-5 text-gold-400 shrink-0 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+            </svg>
+          </button>
+          <div class="faq-answer px-4 sm:px-6">
+            <p class="text-gray-300 text-sm sm:text-base leading-relaxed pb-4 sm:pb-6">
+              ご安心ください。サロンには起業準備中の方から、年商数億の経営者まで幅広い方が参加しています。竹之内塾のオートウェビナー（全12回）は基礎から体系的に学べる内容ですし、ZOOM質問会やチャットでいつでも直接質問できます。一人で悩む必要はありません。二人三脚で一緒に成長していきましょう。
+            </p>
+          </div>
+        </div>
+
+        <!-- Q2 -->
+        <div class="bg-dark-700/60 border border-dark-600 rounded-xl overflow-hidden fade-in">
+          <button class="faq-toggle w-full flex items-center justify-between p-4 sm:p-6 text-left" onclick="toggleFaq(this)">
+            <span class="font-semibold text-sm sm:text-base md:text-lg pr-4">他のオンラインサロンと何が違うんですか？</span>
+            <svg class="w-5 h-5 text-gold-400 shrink-0 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+            </svg>
+          </button>
+          <div class="faq-answer px-4 sm:px-6">
+            <p class="text-gray-300 text-sm sm:text-base leading-relaxed pb-4 sm:pb-6">
+              一番の違いは「距離感」です。多くのサロンは動画コンテンツの配信がメインで、主催者と直接話すことはほぼできません。竹之内サロンでは月1-2回のZOOM質問会、24時間チャット質問、ビジネスプレゼン、オフ会と、竹之内社長と直接やり取りする機会が豊富にあります。さらにBizMind AIという業界初の成功者AIシステムも使い放題。「情報を受け取るだけ」ではなく「結果を出す環境」を提供しています。
+            </p>
+          </div>
+        </div>
+
+        <!-- Q3 (成功率90%の根拠) -->
+        <div class="bg-dark-700/60 border border-dark-600 rounded-xl overflow-hidden fade-in">
+          <button class="faq-toggle w-full flex items-center justify-between p-4 sm:p-6 text-left" onclick="toggleFaq(this)">
+            <span class="font-semibold text-sm sm:text-base md:text-lg pr-4">「成功率90%超」って本当ですか？どうやって計算したんですか？</span>
+            <svg class="w-5 h-5 text-gold-400 shrink-0 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+            </svg>
+          </button>
+          <div class="faq-answer px-4 sm:px-6">
+            <p class="text-gray-300 text-sm sm:text-base leading-relaxed pb-4 sm:pb-6">
+              正直な数字です。竹之内社長が直接関わった20以上の事業のうち、3年以内に事業継続・黒字化できたものが18事業以上。これが90%超という根拠です。失敗した事業がないわけではありません。でも失敗からの学びが、今の成功率を作っています。そのナレッジが全部あなたのものになります。
+            </p>
+          </div>
+        </div>
+
+        <!-- Q4 (価格) -->
+        <div class="bg-dark-700/60 border border-dark-600 rounded-xl overflow-hidden fade-in">
+          <button class="faq-toggle w-full flex items-center justify-between p-4 sm:p-6 text-left" onclick="toggleFaq(this)">
+            <span class="font-semibold text-sm sm:text-base md:text-lg pr-4">月額11,000円の価値はありますか？正直高いと感じるのですが...</span>
+            <svg class="w-5 h-5 text-gold-400 shrink-0 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+            </svg>
+          </button>
+          <div class="faq-answer px-4 sm:px-6">
+            <p class="text-gray-300 text-sm sm:text-base leading-relaxed pb-4 sm:pb-6">
+              お気持ちはよく分かります。ただ、少し計算してみてください。竹之内社長への個別コンサルは通常月55,000円。竹之内塾のウェビナーは元55万円。これらが全て月11,000円（1日たった367円）で利用できます。さらに営業チームに参加すれば月5-10万円の副収入も現実的です。「費用」ではなく「投資」として考えたとき、これほどリターンが見えやすい自己投資は他にないと自信を持ってお伝えできます。
+            </p>
+          </div>
+        </div>
+
+        <!-- Q5 (退会) -->
+        <div class="bg-dark-700/60 border border-dark-600 rounded-xl overflow-hidden fade-in">
+          <button class="faq-toggle w-full flex items-center justify-between p-4 sm:p-6 text-left" onclick="toggleFaq(this)">
+            <span class="font-semibold text-sm sm:text-base md:text-lg pr-4">途中で退会できますか？</span>
+            <svg class="w-5 h-5 text-gold-400 shrink-0 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+            </svg>
+          </button>
+          <div class="faq-answer px-4 sm:px-6">
+            <p class="text-gray-300 text-sm sm:text-base leading-relaxed pb-4 sm:pb-6">
+              はい、いつでも退会可能です。退会手続きもシンプルですので、心配ありません。ただ、入会後すぐに全ての特典が使えるようになりますので、まずは1ヶ月試してみて、その価値を実感してから判断されることをおすすめします。
+            </p>
+          </div>
+        </div>
+
+        <!-- Q6 (営業チーム) -->
+        <div class="bg-dark-700/60 border border-dark-600 rounded-xl overflow-hidden fade-in">
+          <button class="faq-toggle w-full flex items-center justify-between p-4 sm:p-6 text-left" onclick="toggleFaq(this)">
+            <span class="font-semibold text-sm sm:text-base md:text-lg pr-4">営業チームって怪しくないですか？本当に稼げるんですか？</span>
+            <svg class="w-5 h-5 text-gold-400 shrink-0 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+            </svg>
+          </button>
+          <div class="faq-answer px-4 sm:px-6">
+            <p class="text-gray-300 text-sm sm:text-base leading-relaxed pb-4 sm:pb-6">
+              疑問に思われるのは当然です。営業チームでは、竹之内社長が厳選した商品を扱います。無理な勧誘や怪しい商材は一切ありません。営業の基礎から丁寧に教えてもらえるので、未経験の方でも月5-10万円からスタートし、慣れてきた方は月150-200万円を達成しています。もちろん成果には個人差がありますが、正しいやり方を学べる環境は整っています。心配ありません。
+            </p>
+          </div>
+        </div>
+
+        <!-- Q7 (BizMind AI) -->
+        <div class="bg-dark-700/60 border border-dark-600 rounded-xl overflow-hidden fade-in">
+          <button class="faq-toggle w-full flex items-center justify-between p-4 sm:p-6 text-left" onclick="toggleFaq(this)">
+            <span class="font-semibold text-sm sm:text-base md:text-lg pr-4">BizMind AIって何ですか？普通のChatGPTとは違うんですか？</span>
+            <svg class="w-5 h-5 text-gold-400 shrink-0 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+            </svg>
+          </button>
+          <div class="faq-answer px-4 sm:px-6">
+            <p class="text-gray-300 text-sm sm:text-base leading-relaxed pb-4 sm:pb-6">
+              BizMind AIは、各業界の実際の成功者（光通信元No.2の山本浩二社長をはじめとするトップ経営者）にインタビューし、その思考回路や判断基準をAIに落とし込んだサロン独自のシステムです。一般的なChatGPTとは違い、「実際に億単位で成功している経営者のリアルな思考」で回答が返ってきます。24時間いつでも、何度でも質問できます。
+            </p>
+          </div>
+        </div>
+
+        <!-- Q8 (忙しい方) -->
+        <div class="bg-dark-700/60 border border-dark-600 rounded-xl overflow-hidden fade-in">
+          <button class="faq-toggle w-full flex items-center justify-between p-4 sm:p-6 text-left" onclick="toggleFaq(this)">
+            <span class="font-semibold text-sm sm:text-base md:text-lg pr-4">忙しくてイベントに参加できないかもしれません...</span>
+            <svg class="w-5 h-5 text-gold-400 shrink-0 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+            </svg>
+          </button>
+          <div class="faq-answer px-4 sm:px-6">
+            <p class="text-gray-300 text-sm sm:text-base leading-relaxed pb-4 sm:pb-6">
+              ご安心ください。ZOOM講座はアーカイブが残りますし、竹之内塾のオートウェビナーは好きな時間に受講できます。チャット質問は24時間365日対応、BizMind AIもいつでも使えます。忙しい方こそ、自分のペースで活用できる仕組みが整っています。無理なく続けられますので、ご安心ください。
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- ストーリー（Q&Aの後＝感情の最後の一手） -->
+  <!-- ============================================ -->
+  <section class="py-16 sm:py-20 md:py-28 bg-dark-800">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6">
+      <p class="text-gold-400 text-sm tracking-widest text-center mb-4 fade-in">STORY</p>
+      <h2 class="text-2xl sm:text-3xl md:text-4xl font-bold text-center mb-10 sm:mb-12 fade-in">
+        なぜ、竹之内社長は<br><span class="text-gold-400">「全てを教える」</span>のか
+      </h2>
+
+      <div class="text-gray-300 text-sm sm:text-base leading-relaxed space-y-6 fade-in">
+        <p>
+          竹之内社長がビジネスの世界に飛び込んだのは、決して華やかなスタートではありませんでした。
+        </p>
+
+        <p>
+          最初の事業は失敗。資金が底をつき、周りからは「もう辞めたほうがいい」と言われました。銀行口座の残高を見るのが怖かった日々。夜中に一人で事業計画を書き直しながら、「本当にこのまま続けていいのか」と何度も自分に問いかけました。
+        </p>
+
+        <div class="pullquote text-gold-300 text-base sm:text-lg my-8">
+          「あの時、正しい情報をくれる人が1人でもそばにいたら、もっと早く結果を出せたはずだ。」
+        </div>
+
+        <p>
+          しかし、諦めなかった。1つ1つの失敗を分析し、何がダメだったのかを徹底的に研究しました。営業のやり方を10年以上かけて磨き上げ、事業の立ち上げ方を体系化し、「どうすればビジネスで勝てるのか」を法則としてまとめ上げました。
+        </p>
+
+        <p>
+          その結果 -- <span class="text-white font-semibold">20以上の事業を経営し、成功率90%以上</span>。令和の虎では数々の起業家のビジネスを見て、投資し、育ててきました。
+        </p>
+
+        <p>
+          そこで痛感したことがあります。
+        </p>
+
+        <p class="text-white font-semibold text-base sm:text-lg">
+          才能がないから成功できないのではない。<br>
+          努力が足りないから成功できないのでもない。<br>
+          ただ、<span class="text-gold-400">「勝てる情報」を持っている人のそばにいなかっただけ</span>。
+        </p>
+
+        <p>
+          正しい情報と環境さえあれば成功できるのに、それを知らないだけで諦めていく人が多すぎる。かつての自分と同じように。
+        </p>
+
+        <p>
+          だからこのサロンを作りました。
+        </p>
+
+        <div class="bg-dark-800/80 border border-gold-700 rounded-2xl p-6 sm:p-8 my-8">
+          <p class="text-gold-400 font-bold text-lg sm:text-xl text-center leading-relaxed">
+            「自分が持っている全てのナレッジ、人脈、チャンスを、<br class="hidden sm:block">
+            本気で変わりたい人に全部渡す。」
+          </p>
+        </div>
+
+        <p>
+          それが竹之内社長の、このサロンにかける想いです。<br>
+          あなたがもし、「今の現状を変えたい」と少しでも思っているなら、その想いに応える準備はできています。
+        </p>
+      </div>
+
+      <!-- CTA -->
+      <div class="mt-10 sm:mt-12 text-center fade-in">
+        <a href="#entry" class="cta-btn inline-block text-dark-900 font-bold text-sm sm:text-base px-8 py-4 rounded-full">
+          竹之内社長と一緒にビジネスを変える
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- 最終CTA -->
+  <!-- ============================================ -->
+  <section id="entry" class="py-16 sm:py-20 md:py-28 bg-gradient-to-b from-dark-900 to-dark-800 relative overflow-hidden">
+    <div class="absolute inset-0 opacity-5" style="background-image: radial-gradient(circle at 50% 50%, #B8860B 0%, transparent 50%);"></div>
+
+    <div class="relative z-10 max-w-3xl mx-auto px-4 sm:px-6 text-center">
+      <!-- 緊急性バッジ -->
+      <div class="inline-flex items-center gap-2 bg-red-900/30 border border-red-600/50 text-red-400 text-xs sm:text-sm px-4 py-2 rounded-full mb-6 fade-in">
+        <span class="w-2 h-2 bg-red-500 rounded-full animate-pulse"></span>
+        現在の価格は初期メンバー限定です。今後値上げを予定しています。
+      </div>
+
+      <h2 class="text-2xl sm:text-3xl md:text-4xl font-bold mb-6 fade-in">
+        あなたのビジネスの<span class="gold-text">「勝率」</span>を<br>変える準備はできましたか？
+      </h2>
+
+      <div class="text-gray-300 text-sm sm:text-base leading-relaxed mb-8 fade-in space-y-4">
+        <p>成功率90%超の現役社長のナレッジ。成功者のAI。投資機会。10年磨き上げた営業ノウハウ。本物の人脈。<br>これが全て、月額11,000円（1日367円）で手に入ります。</p>
+        <p>ここで一度、想像してみてください。</p>
+        <p class="text-white font-semibold text-base sm:text-lg">1年後、あなたのビジネスは今と変わっていますか？<br>何も変えなければ、おそらく答えは「ノー」です。</p>
+        <p>変えるための第一歩は、「勝てる情報を持っている人のそばに入ること」。<br>その環境が、今ここにあります。</p>
+      </div>
+
+      <!-- Pricing -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6 mb-8 sm:mb-10 fade-in">
+        <div class="bg-dark-700/80 border border-dark-600 rounded-2xl p-6 sm:p-8">
+          <p class="text-gray-400 text-sm mb-2">月払いプラン</p>
+          <p class="text-lg text-gray-400 line-through mb-1">55,000円/月</p>
+          <p class="text-3xl sm:text-4xl font-black gold-text mb-2">11,000<span class="text-base sm:text-lg">円/月</span></p>
+          <p class="text-gray-400 text-xs sm:text-sm">1日あたり約367円</p>
+        </div>
+        <div class="bg-dark-700/80 border-2 border-gold-500 rounded-2xl p-6 sm:p-8 relative" style="box-shadow: 0 0 20px rgba(184,134,11,0.25), inset 0 0 20px rgba(184,134,11,0.05);">
+          <span class="absolute -top-3 left-1/2 -translate-x-1/2 bg-gold-500 text-dark-900 font-bold text-xs px-4 py-1 rounded-full whitespace-nowrap">1ヶ月分おトク</span>
+          <p class="text-gray-400 text-sm mb-2">年払いプラン</p>
+          <p class="text-lg text-gray-400 line-through mb-1">660,000円/年</p>
+          <p class="text-3xl sm:text-4xl font-black gold-text mb-2">132,000<span class="text-base sm:text-lg">円/年</span></p>
+          <p class="text-gold-400 text-xs sm:text-sm font-semibold">月あたり11,000円 → 実質月10,000円</p>
+        </div>
+      </div>
+
+      <!-- CTA Button -->
+      <div class="fade-in">
+        <a href="#" class="cta-btn cta-pulse inline-block text-dark-900 font-bold text-base sm:text-lg md:text-xl px-10 sm:px-12 py-5 sm:py-6 rounded-full">
+          1年後の自分を変えにいく
+        </a>
+        <p class="text-gray-500 text-xs mt-4">※ いつでも退会可能・縛りなし / 無理な勧誘は一切ありません / 決済完了後、即日で全特典が使えます</p>
+      </div>
+
+      <div class="mt-6 sm:mt-8 fade-in">
+        <p class="text-gray-500 text-xs sm:text-sm">
+          VIPコースをご希望の方は<a href="#" class="text-gold-400 underline hover:text-gold-300">こちらからお問い合わせ</a>ください
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- フッター -->
+  <!-- ============================================ -->
+  <footer class="py-8 bg-dark-900 border-t border-dark-700 mb-16 md:mb-0">
+    <div class="max-w-4xl mx-auto px-4 text-center">
+      <p class="text-gray-500 text-xs sm:text-sm">&copy; 2026 竹之内社長オンラインサロン All Rights Reserved.</p>
+      <div class="mt-3 space-x-4">
+        <a href="#" class="text-gray-500 text-xs hover:text-gold-400 transition">特定商取引法に基づく表記</a>
+        <a href="#" class="text-gray-500 text-xs hover:text-gold-400 transition">プライバシーポリシー</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================================ -->
+  <!-- モバイル固定CTAバー -->
+  <!-- ============================================ -->
+  <div id="mobileCta" class="mobile-cta-bar fixed bottom-0 left-0 right-0 z-50 bg-dark-900/95 backdrop-blur-sm border-t border-dark-700 p-3 md:hidden">
+    <a href="#entry" class="cta-btn block text-center text-dark-900 font-bold text-sm px-6 py-3.5 rounded-full">
+      1年後の自分を変えにいく
+    </a>
+  </div>
+
+  <!-- ============================================ -->
+  <!-- JavaScript -->
+  <!-- ============================================ -->
+  <script>
+    // Generate gold particles for hero section
+    (function() {
+      const container = document.getElementById('particles');
+      if (!container) return;
+      const count = 20;
+      for (let i = 0; i < count; i++) {
+        const p = document.createElement('div');
+        p.className = 'particle';
+        p.style.left = Math.random() * 100 + '%';
+        p.style.width = (Math.random() * 4 + 2) + 'px';
+        p.style.height = p.style.width;
+        p.style.animationDuration = (Math.random() * 8 + 6) + 's';
+        p.style.animationDelay = (Math.random() * 10) + 's';
+        container.appendChild(p);
+      }
+    })();
+
+    // Intersection Observer for fade-in
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+
+    // FAQ accordion
+    function toggleFaq(button) {
+      const answer = button.nextElementSibling;
+      const icon = button.querySelector('svg');
+      const isOpen = answer.classList.contains('open');
+
+      document.querySelectorAll('.faq-answer').forEach(a => a.classList.remove('open'));
+      document.querySelectorAll('.faq-toggle svg').forEach(i => i.style.transform = 'rotate(0deg)');
+
+      if (!isOpen) {
+        answer.classList.add('open');
+        icon.style.transform = 'rotate(180deg)';
+      }
+    }
+
+    // Mobile CTA bar - show after scrolling past first view
+    const mobileCta = document.getElementById('mobileCta');
+    const entrySection = document.getElementById('entry');
+    let lastScrollY = 0;
+
+    window.addEventListener('scroll', () => {
+      const scrollY = window.scrollY;
+      const viewportHeight = window.innerHeight;
+
+      // Show after scrolling past first view, hide when entry section is visible
+      if (scrollY > viewportHeight * 0.8) {
+        const entryRect = entrySection.getBoundingClientRect();
+        if (entryRect.top < viewportHeight && entryRect.bottom > 0) {
+          mobileCta.classList.remove('show');
+        } else {
+          mobileCta.classList.add('show');
+        }
+      } else {
+        mobileCta.classList.remove('show');
+      }
+
+      lastScrollY = scrollY;
+    }, { passive: true });
+  </script>
+
+</body>
+</html>
